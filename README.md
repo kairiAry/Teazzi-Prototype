@@ -97,7 +97,7 @@ prototype/
 
 1. **Clone repositori dan masuk ke folder proyek**
    ```bash
-   git clone <url-repositori-anda>
+   git clone https://github.com/kairiAry/Teazzi-Prototype.git
    cd prototype
    ```
 
