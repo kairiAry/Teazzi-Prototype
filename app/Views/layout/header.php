@@ -69,7 +69,7 @@
             position: absolute;
             left: 0;
             right: 0;
-            bottom: -1px;
+            bottom: 0;
             height: 2px;
             background-color: #1E4638;
         }
@@ -90,7 +90,7 @@
                     </div>
                 </a>
 
-                <nav class="flex items-center gap-5 overflow-x-auto">
+                <nav class="flex items-center gap-5 overflow-x-auto overflow-y-hidden">
                     <a href="<?= site_url('/') ?>" class="nav-link <?= ($activeNav ?? '') === 'home' ? 'active' : '' ?>">Ringkasan</a>
                     <a href="<?= site_url('menu') ?>" class="nav-link <?= ($activeNav ?? '') === 'menu' ? 'active' : '' ?>">QR Menu</a>
                     <a href="<?= site_url('status') ?>" class="nav-link <?= ($activeNav ?? '') === 'status' ? 'active' : '' ?>">Status &amp; Feedback</a>
